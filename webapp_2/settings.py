@@ -29,8 +29,8 @@ def env_list(name, default=''):
 
 
 # ============ 基础配置 ============
-DEBUG = env_bool('DJANGO_DEBUG', True)
-
+DEBUG = env_bool('DJANGO_DEBUG', False)
+ALLOWED_HOSTS = ['39.96.192.252']
 SECRET_KEY = os.environ.get(
     'DJANGO_SECRET_KEY',
     'django-insecure-mtx+3ahj&j1zd132p(iorg5ezdwa&907i1b0di%9y0924%2a3#',
