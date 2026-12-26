@@ -1,0 +1,24 @@
+# 虚拟环境
+.venv/
+.idea/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 本地数据库
+db.sqlite3
+
+# 环境变量与日志
+.env
+logs/
+*.log
+
+# collectstatic 产物
+staticfiles/
+
+# 运行时缓存（字体子集等）
+.cache/
+
+# 打包文件
+version_L.zip
