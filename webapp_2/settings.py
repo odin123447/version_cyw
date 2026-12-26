@@ -90,15 +90,19 @@ WSGI_APPLICATION = 'webapp_2.wsgi.application'
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
 
-# ============ 数据库 ============
-# 默认使用项目下的 SQLite，可用 DJANGO_DB_PATH 指向其他位置
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': os.environ.get('DJANGO_DB_PATH') or BASE_DIR / 'db.sqlite3',
+        'ENGINE': 'django.db.backends.mysql',
+        'NAME': 'hanzi_db',
+        'USER': 'hanzi_manager',
+        'PASSWORD': 'FExfcMpAhJdHNkAi',
+        'HOST': '127.0.0.1',
+        'PORT': '3306',
+        'OPTIONS':{
+                'charset': 'utf8mb4',  # 强制使用 4 字节字符集
+        },
     }
 }
-
 
 # Password validation
 
